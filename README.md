@@ -19,38 +19,36 @@ izvēlēties apģērbu un aksesuārus.
 - [x] Izveidot pogu "Iziet" (Button).
 - [x] Izveidot tēla veidošanas ainu.
 - [x] Nodrošināt pārslēgšanos starp ainām.
-- [ ] Pievienot divus apģērbjamus tēlus (Image).
-- [ ] Pievienot tēla vārda ievades lauku (Input Field).
-- [ ] Pievienot dzimšanas gada ievades lauku (Input Field).
-- [ ] Ierobežot dzimšanas gada ievadi tikai ar skaitļiem.
-- [ ] Pievienot apstiprināšanas pogu (Button).
-- [ ] Izveidot vecuma aprēķināšanas funkciju.
-- [ ] Attēlot tēla vārdu un vecumu (Text).
-- [ ] Pievienot tēlu izvēlni (Dropdown).
-- [ ] Izveidot apģērbu un aksesuāru kategorijas.
-- [ ] Pievienot vismaz 3 apģērbus katrā kategorijā.
-- [ ] Pievienot kategoriju slēdžus (Toggle).
-- [ ] Nodrošināt apģērbu parādīšanu un paslēpšanu.
-- [ ] Izveidot apģērbu pārvietošanu (Drag and Drop).
-- [ ] Pievienot tēlu aprakstus (Scroll View).
-- [ ] Nodrošināt apraksta maiņu, mainot tēlu.
-- [ ] Pievienot tēla garuma regulēšanu (Slider).
-- [ ] Pievienot tēla platuma regulēšanu (Slider).
-- [ ] Pievienot pogu klikšķu skaņas.
-- [ ] Pievienot fona mūziku.
-- [ ] Pievienot tēlu skaņas efektus.
+- [x] Pievienot divus apģērbjamus tēlus (Image).
+- [x] Pievienot tēla vārda ievades lauku (Input Field).
+- [x] Pievienot dzimšanas gada ievades lauku (Input Field).
+- [x] Ierobežot dzimšanas gada ievadi tikai ar skaitļiem.
+- [x] Pievienot apstiprināšanas pogu (Button).
+- [x] Izveidot vecuma aprēķināšanas funkciju.
+- [x] Attēlot tēla vārdu un vecumu (Text).
+- [x] Pievienot tēlu izvēlni (Dropdown).
+- [x] Izveidot apģērbu un aksesuāru kategorijas.
+- [x] Pievienot vismaz 3 apģērbus katrā kategorijā.
+- [x] Pievienot kategoriju slēdžus (Toggle).
+- [x] Nodrošināt apģērbu parādīšanu un paslēpšanu.
+- [x] Izveidot apģērbu pārvietošanu (Drag and Drop).
+- [x] Pievienot tēlu aprakstus (Scroll View).
+- [x] Nodrošināt apraksta maiņu, mainot tēlu.
+- [x] Pievienot tēla garuma regulēšanu (Slider).
+- [x] Pievienot tēla platuma regulēšanu (Slider).
+- [x] Pievienot pogu klikšķu skaņas.
+- [x] Pievienot fona mūziku.
+- [x] Pievienot tēlu skaņas efektus.
 - [ ] Pārbaudīt spēles funkcionalitāti.
 - [ ] Eksportēt projektu Windows platformai.
 - [ ] Izveidot ZIP arhīvu.
 - [ ] Iesniegt projektu un publisko GitHub saiti.
 
-## Izmantotās tehnoloģijas
+## Turpmākie uzlabojumi
 
-- Unity 6.3 LTS
-- C#
-- Unity UI
-- Git
-- GitHub
+- Izveidot vīrieša tēla garderobi.
+- Uzlabot apģērbu novietojumu uz tēla.
+- Papildināt apģērbu un aksesuāru izvēli.
 
 ## Projekta versionēšana
 
