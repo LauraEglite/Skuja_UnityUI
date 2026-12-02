@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 77d9a28428c7fd2478113ed8c54d94a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7809656790504630610
+    second: Beige Ballet Flats with Gold-Tipped Bows_0
+  - first:
+      213: -5909128504939488412
+    second: Beige Ballet Flats with Gold-Tipped Bows_1
+  - first:
+      213: 6810998681098636939
+    second: Beige Ballet Flats with Gold-Tipped Bows_2
+  - first:
+      213: 7562625659340278812
+    second: Beige Ballet Flats with Gold-Tipped Bows_3
+  - first:
+      213: 5173776306738948740
+    second: Beige Ballet Flats with Gold-Tipped Bows_4
+  - first:
+      213: 8060454144868944003
+    second: Beige Ballet Flats with Gold-Tipped Bows_5
+  - first:
+      213: -7026935414822495588
+    second: Beige Ballet Flats with Gold-Tipped Bows_6
+  - first:
+      213: -7050063797339542277
+    second: Beige Ballet Flats with Gold-Tipped Bows_7
+  - first:
+      213: 280113596802530862
+    second: Beige Ballet Flats with Gold-Tipped Bows_8
+  - first:
+      213: -8761826803645583582
+    second: Beige Ballet Flats with Gold-Tipped Bows_9
+  - first:
+      213: 4502481770096648401
+    second: Beige Ballet Flats with Gold-Tipped Bows_10
+  - first:
+      213: 1376372547055951285
+    second: Beige Ballet Flats with Gold-Tipped Bows_11
+  - first:
+      213: 5747946236482952876
+    second: Beige Ballet Flats with Gold-Tipped Bows_12
+  - first:
+      213: 932115480708610002
+    second: Beige Ballet Flats with Gold-Tipped Bows_13
+  - first:
+      213: -7906795019276083457
+    second: Beige Ballet Flats with Gold-Tipped Bows_14
+  - first:
+      213: -2405686430809571304
+    second: Beige Ballet Flats with Gold-Tipped Bows_15
+  - first:
+      213: -2739919107413399974
+    second: Beige Ballet Flats with Gold-Tipped Bows_16
+  - first:
+      213: 7901288694988042800
+    second: Beige Ballet Flats with Gold-Tipped Bows_17
+  - first:
+      213: 8940276413141937528
+    second: Beige Ballet Flats with Gold-Tipped Bows_18
+  - first:
+      213: 1578243201494902680
+    second: Beige Ballet Flats with Gold-Tipped Bows_19
+  - first:
+      213: 8967498468945450146
+    second: Beige Ballet Flats with Gold-Tipped Bows_20
+  - first:
+      213: 1370562431269962737
+    second: Beige Ballet Flats with Gold-Tipped Bows_21
+  - first:
+      213: 5253359154681710352
+    second: Beige Ballet Flats with Gold-Tipped Bows_22
+  - first:
+      213: 7163745004902338089
+    second: Beige Ballet Flats with Gold-Tipped Bows_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1523
+        height: 1006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea61140c6868e9390800000000000000
+      internalID: -7809656790504630610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_1
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 976
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b52f2ceee8efda0800000000000000
+      internalID: -5909128504939488412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 960
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ec988d637858e50800000000000000
+      internalID: 6810998681098636939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_3
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 964
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c4b3af7f7d3f860800000000000000
+      internalID: 7562625659340278812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_4
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 947
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ae18e9322fcc740800000000000000
+      internalID: 5173776306738948740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_5
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 931
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3880d31b65c7cdf60800000000000000
+      internalID: 8060454144868944003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_6
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 903
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a94e3787f4b7e90800000000000000
+      internalID: -7026935414822495588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_7
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 918
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc2cb34454292e90800000000000000
+      internalID: -7050063797339542277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_8
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 877
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2efb2a05d923e300800000000000000
+      internalID: 280113596802530862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_9
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 879
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f6539b1fcb76680800000000000000
+      internalID: -8761826803645583582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_10
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 839
+        width: 79
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0684290570c7e30800000000000000
+      internalID: 4502481770096648401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_11
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 791
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd9ed90a8bd91310800000000000000
+      internalID: 1376372547055951285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_12
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 715
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae1c9de5aec4cf40800000000000000
+      internalID: 5747946236482952876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_13
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 733
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d77745571a8fec00800000000000000
+      internalID: 932115480708610002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_14
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 703
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe983c62db654290800000000000000
+      internalID: -7906795019276083457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_15
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 705
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8104e92efe84d9ed0800000000000000
+      internalID: -2405686430809571304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_16
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 701
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56a159a61ad9f9d0800000000000000
+      internalID: -2739919107413399974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 543
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032729c843407ad60800000000000000
+      internalID: 7901288694988042800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 447
+        width: 88
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87de027b70e321c70800000000000000
+      internalID: 8940276413141937528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 501
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897674274db07e510800000000000000
+      internalID: 1578243201494902680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_20
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 295
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a45a5d7854f27c70800000000000000
+      internalID: 8967498468945450146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3875a0547350310800000000000000
+      internalID: 1370562431269962737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 65
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0178954515ea7e840800000000000000
+      internalID: 5253359154681710352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beige Ballet Flats with Gold-Tipped Bows_23
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ecea6702cba6360800000000000000
+      internalID: 7163745004902338089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Beige Ballet Flats with Gold-Tipped Bows_0: -7809656790504630610
+      Beige Ballet Flats with Gold-Tipped Bows_1: -5909128504939488412
+      Beige Ballet Flats with Gold-Tipped Bows_10: 4502481770096648401
+      Beige Ballet Flats with Gold-Tipped Bows_11: 1376372547055951285
+      Beige Ballet Flats with Gold-Tipped Bows_12: 5747946236482952876
+      Beige Ballet Flats with Gold-Tipped Bows_13: 932115480708610002
+      Beige Ballet Flats with Gold-Tipped Bows_14: -7906795019276083457
+      Beige Ballet Flats with Gold-Tipped Bows_15: -2405686430809571304
+      Beige Ballet Flats with Gold-Tipped Bows_16: -2739919107413399974
+      Beige Ballet Flats with Gold-Tipped Bows_17: 7901288694988042800
+      Beige Ballet Flats with Gold-Tipped Bows_18: 8940276413141937528
+      Beige Ballet Flats with Gold-Tipped Bows_19: 1578243201494902680
+      Beige Ballet Flats with Gold-Tipped Bows_2: 6810998681098636939
+      Beige Ballet Flats with Gold-Tipped Bows_20: 8967498468945450146
+      Beige Ballet Flats with Gold-Tipped Bows_21: 1370562431269962737
+      Beige Ballet Flats with Gold-Tipped Bows_22: 5253359154681710352
+      Beige Ballet Flats with Gold-Tipped Bows_23: 7163745004902338089
+      Beige Ballet Flats with Gold-Tipped Bows_3: 7562625659340278812
+      Beige Ballet Flats with Gold-Tipped Bows_4: 5173776306738948740
+      Beige Ballet Flats with Gold-Tipped Bows_5: 8060454144868944003
+      Beige Ballet Flats with Gold-Tipped Bows_6: -7026935414822495588
+      Beige Ballet Flats with Gold-Tipped Bows_7: -7050063797339542277
+      Beige Ballet Flats with Gold-Tipped Bows_8: 280113596802530862
+      Beige Ballet Flats with Gold-Tipped Bows_9: -8761826803645583582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

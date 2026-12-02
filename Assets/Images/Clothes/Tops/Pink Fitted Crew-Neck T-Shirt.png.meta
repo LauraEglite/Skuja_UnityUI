@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 4ba0c49eba9c2fd4d9082fca12cbd63a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9013029209238242494
+    second: Pink Fitted Crew-Neck T-Shirt_0
+  - first:
+      213: -5432884652530636627
+    second: Pink Fitted Crew-Neck T-Shirt_1
+  - first:
+      213: -5144457224564097270
+    second: Pink Fitted Crew-Neck T-Shirt_2
+  - first:
+      213: -203719378351111764
+    second: Pink Fitted Crew-Neck T-Shirt_3
+  - first:
+      213: 1202495802121519770
+    second: Pink Fitted Crew-Neck T-Shirt_4
+  - first:
+      213: 276658355702344638
+    second: Pink Fitted Crew-Neck T-Shirt_5
+  - first:
+      213: -7539412199134898577
+    second: Pink Fitted Crew-Neck T-Shirt_6
+  - first:
+      213: 7042232169594222189
+    second: Pink Fitted Crew-Neck T-Shirt_7
+  - first:
+      213: -7589301951816724650
+    second: Pink Fitted Crew-Neck T-Shirt_8
+  - first:
+      213: -4378076783474425006
+    second: Pink Fitted Crew-Neck T-Shirt_9
+  - first:
+      213: 4869573924443159779
+    second: Pink Fitted Crew-Neck T-Shirt_10
+  - first:
+      213: -8961453219567917956
+    second: Pink Fitted Crew-Neck T-Shirt_11
+  - first:
+      213: 3141409593062977812
+    second: Pink Fitted Crew-Neck T-Shirt_12
+  - first:
+      213: -102696018252774168
+    second: Pink Fitted Crew-Neck T-Shirt_13
+  - first:
+      213: 3235463251342071264
+    second: Pink Fitted Crew-Neck T-Shirt_14
+  - first:
+      213: -6635660273280115076
+    second: Pink Fitted Crew-Neck T-Shirt_15
+  - first:
+      213: -6279649741981493889
+    second: Pink Fitted Crew-Neck T-Shirt_16
+  - first:
+      213: 6143518482580472893
+    second: Pink Fitted Crew-Neck T-Shirt_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1297
+        height: 1181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b7221ffa94be280800000000000000
+      internalID: -9013029209238242494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_1
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1165
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da86d3471348a94b0800000000000000
+      internalID: -5432884652530636627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_2
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1176
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f3aa729673b98b0800000000000000
+      internalID: -5144457224564097270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_3
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1172
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c4830e4e3c2df0800000000000000
+      internalID: -203719378351111764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1159
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a920a599f8f10b010800000000000000
+      internalID: 1202495802121519770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1147
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb28c70f43e6d300800000000000000
+      internalID: 276658355702344638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_6
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1132
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f665157ec80ae5790800000000000000
+      internalID: -7539412199134898577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1147
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66fd7ec8d80bb160800000000000000
+      internalID: 7042232169594222189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_8
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1130
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f09cca5126da690800000000000000
+      internalID: -7589301951816724650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_9
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1135
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2534f998c52fd33c0800000000000000
+      internalID: -4378076783474425006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_10
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1059
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec70f52fa3349340800000000000000
+      internalID: 4869573924443159779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_11
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1060
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74af50d6c582a380800000000000000
+      internalID: -8961453219567917956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1061
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411f5888167889b20800000000000000
+      internalID: 3141409593062977812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1026
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e44238f386239ef0800000000000000
+      internalID: -102696018252774168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_14
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 995
+        width: 35
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e513145faca6ec20800000000000000
+      internalID: 3235463251342071264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 997
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e97f0832669e3a0800000000000000
+      internalID: -6635660273280115076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_16
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 623
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75d157a4d33ad8a0800000000000000
+      internalID: -6279649741981493889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Fitted Crew-Neck T-Shirt_17
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 461
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3481499289224550800000000000000
+      internalID: 6143518482580472893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pink Fitted Crew-Neck T-Shirt_0: -9013029209238242494
+      Pink Fitted Crew-Neck T-Shirt_1: -5432884652530636627
+      Pink Fitted Crew-Neck T-Shirt_10: 4869573924443159779
+      Pink Fitted Crew-Neck T-Shirt_11: -8961453219567917956
+      Pink Fitted Crew-Neck T-Shirt_12: 3141409593062977812
+      Pink Fitted Crew-Neck T-Shirt_13: -102696018252774168
+      Pink Fitted Crew-Neck T-Shirt_14: 3235463251342071264
+      Pink Fitted Crew-Neck T-Shirt_15: -6635660273280115076
+      Pink Fitted Crew-Neck T-Shirt_16: -6279649741981493889
+      Pink Fitted Crew-Neck T-Shirt_17: 6143518482580472893
+      Pink Fitted Crew-Neck T-Shirt_2: -5144457224564097270
+      Pink Fitted Crew-Neck T-Shirt_3: -203719378351111764
+      Pink Fitted Crew-Neck T-Shirt_4: 1202495802121519770
+      Pink Fitted Crew-Neck T-Shirt_5: 276658355702344638
+      Pink Fitted Crew-Neck T-Shirt_6: -7539412199134898577
+      Pink Fitted Crew-Neck T-Shirt_7: 7042232169594222189
+      Pink Fitted Crew-Neck T-Shirt_8: -7589301951816724650
+      Pink Fitted Crew-Neck T-Shirt_9: -4378076783474425006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

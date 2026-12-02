@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 9dc282bd61ece0a41b307b3baa609e3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3995406535007270669
+    second: Classic White Low-Top Sneakers Pair_0
+  - first:
+      213: -691727585550329450
+    second: Classic White Low-Top Sneakers Pair_1
+  - first:
+      213: 5030769019092755576
+    second: Classic White Low-Top Sneakers Pair_2
+  - first:
+      213: 7767432740090309788
+    second: Classic White Low-Top Sneakers Pair_3
+  - first:
+      213: 6891407716128105864
+    second: Classic White Low-Top Sneakers Pair_4
+  - first:
+      213: -3618495151328007524
+    second: Classic White Low-Top Sneakers Pair_5
+  - first:
+      213: -7646026233635156391
+    second: Classic White Low-Top Sneakers Pair_6
+  - first:
+      213: 171852079839109873
+    second: Classic White Low-Top Sneakers Pair_7
+  - first:
+      213: 6184717206532081173
+    second: Classic White Low-Top Sneakers Pair_8
+  - first:
+      213: 5450741118855243335
+    second: Classic White Low-Top Sneakers Pair_9
+  - first:
+      213: -5384335632070764208
+    second: Classic White Low-Top Sneakers Pair_10
+  - first:
+      213: 6131624716801486814
+    second: Classic White Low-Top Sneakers Pair_11
+  - first:
+      213: 9197565254140050452
+    second: Classic White Low-Top Sneakers Pair_12
+  - first:
+      213: 8608145567254674128
+    second: Classic White Low-Top Sneakers Pair_13
+  - first:
+      213: 7326603102787772096
+    second: Classic White Low-Top Sneakers Pair_14
+  - first:
+      213: 3643854441171290203
+    second: Classic White Low-Top Sneakers Pair_15
+  - first:
+      213: 4541144909029481777
+    second: Classic White Low-Top Sneakers Pair_16
+  - first:
+      213: 1161397715558471062
+    second: Classic White Low-Top Sneakers Pair_17
+  - first:
+      213: -1030802211391352818
+    second: Classic White Low-Top Sneakers Pair_18
+  - first:
+      213: 4594764836423695833
+    second: Classic White Low-Top Sneakers Pair_19
+  - first:
+      213: 6589644631522777497
+    second: Classic White Low-Top Sneakers Pair_20
+  - first:
+      213: -1222554872037890260
+    second: Classic White Low-Top Sneakers Pair_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 705
+        width: 213
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07f1643319827730800000000000000
+      internalID: 3995406535007270669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_1
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 875
+        width: 173
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6991fe50d6d7666f0800000000000000
+      internalID: -691727585550329450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_2
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 947
+        width: 154
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874601ac4c1e0d540800000000000000
+      internalID: 5030769019092755576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_3
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 959
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c62d96ce67bcb60800000000000000
+      internalID: 7767432740090309788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_4
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 873
+        width: 201
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885a33a3ec233af50800000000000000
+      internalID: 6891407716128105864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_5
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 927
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aee9bd4d588cdc0800000000000000
+      internalID: -3618495151328007524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_6
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 926
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ecbd0a6abd3e590800000000000000
+      internalID: -7646026233635156391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_7
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 869
+        width: 204
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2e8bc5e8a826200800000000000000
+      internalID: 171852079839109873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_8
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 881
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5164793088784d550800000000000000
+      internalID: 6184717206532081173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_9
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 863
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7466bf71b2ce4ab40800000000000000
+      internalID: 5450741118855243335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_10
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 807
+        width: 123
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05991f2254ff645b0800000000000000
+      internalID: -5384335632070764208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_11
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 851
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf25f47138e71550800000000000000
+      internalID: 6131624716801486814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 658
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c3e7b2ed054af70800000000000000
+      internalID: 9197565254140050452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_13
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 1395
+        height: 846
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da711719c6467770800000000000000
+      internalID: 8608145567254674128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 431
+        width: 59
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce90f734b25da560800000000000000
+      internalID: 7326603102787772096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_15
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 504
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b588e3bee42919230800000000000000
+      internalID: 3643854441171290203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_16
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 487
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d96481c33650f30800000000000000
+      internalID: 4541144909029481777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69510d6a11d1e1010800000000000000
+      internalID: 1161397715558471062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_18
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 337
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00d454a9dad1b1f0800000000000000
+      internalID: -1030802211391352818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 99
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd7d7d4642e3cf30800000000000000
+      internalID: 4594764836423695833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_20
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 263
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99999f101ee137b50800000000000000
+      internalID: 6589644631522777497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Classic White Low-Top Sneakers Pair_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 23
+        width: 13
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2722cd32dc980fe0800000000000000
+      internalID: -1222554872037890260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Classic White Low-Top Sneakers Pair_0: 3995406535007270669
+      Classic White Low-Top Sneakers Pair_1: -691727585550329450
+      Classic White Low-Top Sneakers Pair_10: -5384335632070764208
+      Classic White Low-Top Sneakers Pair_11: 6131624716801486814
+      Classic White Low-Top Sneakers Pair_12: 9197565254140050452
+      Classic White Low-Top Sneakers Pair_13: 8608145567254674128
+      Classic White Low-Top Sneakers Pair_14: 7326603102787772096
+      Classic White Low-Top Sneakers Pair_15: 3643854441171290203
+      Classic White Low-Top Sneakers Pair_16: 4541144909029481777
+      Classic White Low-Top Sneakers Pair_17: 1161397715558471062
+      Classic White Low-Top Sneakers Pair_18: -1030802211391352818
+      Classic White Low-Top Sneakers Pair_19: 4594764836423695833
+      Classic White Low-Top Sneakers Pair_2: 5030769019092755576
+      Classic White Low-Top Sneakers Pair_20: 6589644631522777497
+      Classic White Low-Top Sneakers Pair_21: -1222554872037890260
+      Classic White Low-Top Sneakers Pair_3: 7767432740090309788
+      Classic White Low-Top Sneakers Pair_4: 6891407716128105864
+      Classic White Low-Top Sneakers Pair_5: -3618495151328007524
+      Classic White Low-Top Sneakers Pair_6: -7646026233635156391
+      Classic White Low-Top Sneakers Pair_7: 171852079839109873
+      Classic White Low-Top Sneakers Pair_8: 6184717206532081173
+      Classic White Low-Top Sneakers Pair_9: 5450741118855243335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

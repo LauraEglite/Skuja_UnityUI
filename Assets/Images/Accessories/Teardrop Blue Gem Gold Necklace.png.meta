@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: f71bd1ad0a07bf547a3e62a9ad706b53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3195114838464811932
+    second: Teardrop Blue Gem Gold Necklace_0
+  - first:
+      213: 2180753941786600693
+    second: Teardrop Blue Gem Gold Necklace_1
+  - first:
+      213: 7807588096906183031
+    second: Teardrop Blue Gem Gold Necklace_2
+  - first:
+      213: -4808920654192891226
+    second: Teardrop Blue Gem Gold Necklace_3
+  - first:
+      213: 1405287745805259166
+    second: Teardrop Blue Gem Gold Necklace_4
+  - first:
+      213: -3165217057352128174
+    second: Teardrop Blue Gem Gold Necklace_5
+  - first:
+      213: 3030182175113774038
+    second: Teardrop Blue Gem Gold Necklace_6
+  - first:
+      213: 6310562877176287893
+    second: Teardrop Blue Gem Gold Necklace_7
+  - first:
+      213: -4925410849189517302
+    second: Teardrop Blue Gem Gold Necklace_8
+  - first:
+      213: -5144021165223187038
+    second: Teardrop Blue Gem Gold Necklace_9
+  - first:
+      213: 1105995341004538059
+    second: Teardrop Blue Gem Gold Necklace_10
+  - first:
+      213: 4490468383041353805
+    second: Teardrop Blue Gem Gold Necklace_11
+  - first:
+      213: -5144814787976670057
+    second: Teardrop Blue Gem Gold Necklace_12
+  - first:
+      213: 4323896303998395953
+    second: Teardrop Blue Gem Gold Necklace_13
+  - first:
+      213: -7070711532881854061
+    second: Teardrop Blue Gem Gold Necklace_14
+  - first:
+      213: -3530775126046189252
+    second: Teardrop Blue Gem Gold Necklace_15
+  - first:
+      213: -4617205703081967071
+    second: Teardrop Blue Gem Gold Necklace_16
+  - first:
+      213: 654353341995347916
+    second: Teardrop Blue Gem Gold Necklace_17
+  - first:
+      213: -2877356389154995756
+    second: Teardrop Blue Gem Gold Necklace_18
+  - first:
+      213: -2587120779327829842
+    second: Teardrop Blue Gem Gold Necklace_19
+  - first:
+      213: 6428390467445453407
+    second: Teardrop Blue Gem Gold Necklace_20
+  - first:
+      213: 8235977239693656379
+    second: Teardrop Blue Gem Gold Necklace_21
+  - first:
+      213: -909397827417178344
+    second: Teardrop Blue Gem Gold Necklace_22
+  - first:
+      213: -3758425603119332687
+    second: Teardrop Blue Gem Gold Necklace_23
+  - first:
+      213: 7003935529263684557
+    second: Teardrop Blue Gem Gold Necklace_24
+  - first:
+      213: -6881436059426442838
+    second: Teardrop Blue Gem Gold Necklace_25
+  - first:
+      213: 8161288747025624515
+    second: Teardrop Blue Gem Gold Necklace_26
+  - first:
+      213: 1042637242597669122
+    second: Teardrop Blue Gem Gold Necklace_27
+  - first:
+      213: -2243283037622293257
+    second: Teardrop Blue Gem Gold Necklace_28
+  - first:
+      213: -7669166075359134467
+    second: Teardrop Blue Gem Gold Necklace_29
+  - first:
+      213: -643180925436000574
+    second: Teardrop Blue Gem Gold Necklace_30
+  - first:
+      213: 1871165107018334570
+    second: Teardrop Blue Gem Gold Necklace_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_0
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 47
+        width: 1107
+        height: 977
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ca9bc9bfba8a3d0800000000000000
+      internalID: -3195114838464811932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 935
+        width: 137
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f429bae728934e10800000000000000
+      internalID: 2180753941786600693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_2
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 916
+        width: 101
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77149acf1002a5c60800000000000000
+      internalID: 7807588096906183031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_3
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 959
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa2bcdc428434db0800000000000000
+      internalID: -4808920654192891226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_4
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 911
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e919eef52c5908310800000000000000
+      internalID: 1405287745805259166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_5
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 883
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259e48b3bd3e214d0800000000000000
+      internalID: -3165217057352128174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_6
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 917
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3806832ae5d0a20800000000000000
+      internalID: 3030182175113774038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_7
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 776
+        width: 155
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921cd2808f939750800000000000000
+      internalID: 6310562877176287893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_8
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 889
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082439bdec65abb0800000000000000
+      internalID: -4925410849189517302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_9
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 647
+        width: 249
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ade7c12104cc98b0800000000000000
+      internalID: -5144021165223187038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_10
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 901
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc000df17e8495f00800000000000000
+      internalID: 1105995341004538059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_11
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 855
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d487d4ee339515e30800000000000000
+      internalID: 4490468383041353805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_12
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 839
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794597f6532f998b0800000000000000
+      internalID: -5144814787976670057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_13
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 838
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136e27d87c0910c30800000000000000
+      internalID: 4323896303998395953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_14
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 817
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391c155b259cfdd90800000000000000
+      internalID: -7070711532881854061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_15
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 665
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c395b3ecaba200fc0800000000000000
+      internalID: -3530775126046189252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_16
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 605
+        width: 53
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12244e440e36cefb0800000000000000
+      internalID: -4617205703081967071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_17
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 665
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfe83bc5eab41900800000000000000
+      internalID: 654353341995347916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_18
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 647
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d14734eb939118d0800000000000000
+      internalID: -2877356389154995756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_19
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 655
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8022dbb53b81cd0800000000000000
+      internalID: -2587120779327829842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_20
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 623
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f791321b363950800000000000000
+      internalID: 6428390467445453407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_21
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 641
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b318426d9a11c4270800000000000000
+      internalID: 8235977239693656379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_22
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 639
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f79418e7b2163f0800000000000000
+      internalID: -909397827417178344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_23
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 622
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2c653b3d367dbc0800000000000000
+      internalID: -3758425603119332687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_24
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 589
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbdf73614af23160800000000000000
+      internalID: 7003935529263684557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_25
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 578
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1b2550d5a3080a0800000000000000
+      internalID: -6881436059426442838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_26
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 543
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdead300e8b24170800000000000000
+      internalID: 8161288747025624515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_27
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 543
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20970aa4c01387e00800000000000000
+      internalID: 1042637242597669122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_28
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 542
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc2dd376f14ed0e0800000000000000
+      internalID: -2243283037622293257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_29
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 547
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcfdb26616a19590800000000000000
+      internalID: -7669166075359134467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_30
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 527
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c684152b56f217f0800000000000000
+      internalID: -643180925436000574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Teardrop Blue Gem Gold Necklace_31
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 503
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a610fef30c6b7f910800000000000000
+      internalID: 1871165107018334570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Teardrop Blue Gem Gold Necklace_0: -3195114838464811932
+      Teardrop Blue Gem Gold Necklace_1: 2180753941786600693
+      Teardrop Blue Gem Gold Necklace_10: 1105995341004538059
+      Teardrop Blue Gem Gold Necklace_11: 4490468383041353805
+      Teardrop Blue Gem Gold Necklace_12: -5144814787976670057
+      Teardrop Blue Gem Gold Necklace_13: 4323896303998395953
+      Teardrop Blue Gem Gold Necklace_14: -7070711532881854061
+      Teardrop Blue Gem Gold Necklace_15: -3530775126046189252
+      Teardrop Blue Gem Gold Necklace_16: -4617205703081967071
+      Teardrop Blue Gem Gold Necklace_17: 654353341995347916
+      Teardrop Blue Gem Gold Necklace_18: -2877356389154995756
+      Teardrop Blue Gem Gold Necklace_19: -2587120779327829842
+      Teardrop Blue Gem Gold Necklace_2: 7807588096906183031
+      Teardrop Blue Gem Gold Necklace_20: 6428390467445453407
+      Teardrop Blue Gem Gold Necklace_21: 8235977239693656379
+      Teardrop Blue Gem Gold Necklace_22: -909397827417178344
+      Teardrop Blue Gem Gold Necklace_23: -3758425603119332687
+      Teardrop Blue Gem Gold Necklace_24: 7003935529263684557
+      Teardrop Blue Gem Gold Necklace_25: -6881436059426442838
+      Teardrop Blue Gem Gold Necklace_26: 8161288747025624515
+      Teardrop Blue Gem Gold Necklace_27: 1042637242597669122
+      Teardrop Blue Gem Gold Necklace_28: -2243283037622293257
+      Teardrop Blue Gem Gold Necklace_29: -7669166075359134467
+      Teardrop Blue Gem Gold Necklace_3: -4808920654192891226
+      Teardrop Blue Gem Gold Necklace_30: -643180925436000574
+      Teardrop Blue Gem Gold Necklace_31: 1871165107018334570
+      Teardrop Blue Gem Gold Necklace_4: 1405287745805259166
+      Teardrop Blue Gem Gold Necklace_5: -3165217057352128174
+      Teardrop Blue Gem Gold Necklace_6: 3030182175113774038
+      Teardrop Blue Gem Gold Necklace_7: 6310562877176287893
+      Teardrop Blue Gem Gold Necklace_8: -4925410849189517302
+      Teardrop Blue Gem Gold Necklace_9: -5144021165223187038
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

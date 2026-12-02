@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 85464acefc9c57a46ae4f8ba97dc66bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1135872766343230331
+    second: White Tailored Blouse with Rolled Sleeves_0
+  - first:
+      213: -9049423177532485935
+    second: White Tailored Blouse with Rolled Sleeves_1
+  - first:
+      213: 5345170998252188245
+    second: White Tailored Blouse with Rolled Sleeves_2
+  - first:
+      213: -3671743980381804090
+    second: White Tailored Blouse with Rolled Sleeves_3
+  - first:
+      213: -5092732827739049144
+    second: White Tailored Blouse with Rolled Sleeves_4
+  - first:
+      213: 7609802809881028187
+    second: White Tailored Blouse with Rolled Sleeves_5
+  - first:
+      213: 356030130769357936
+    second: White Tailored Blouse with Rolled Sleeves_6
+  - first:
+      213: 1395120421266625571
+    second: White Tailored Blouse with Rolled Sleeves_7
+  - first:
+      213: 4098339747146936216
+    second: White Tailored Blouse with Rolled Sleeves_8
+  - first:
+      213: 2886364096021553031
+    second: White Tailored Blouse with Rolled Sleeves_9
+  - first:
+      213: 6591035677835813465
+    second: White Tailored Blouse with Rolled Sleeves_10
+  - first:
+      213: -7966595107079712892
+    second: White Tailored Blouse with Rolled Sleeves_11
+  - first:
+      213: -3023717955930573567
+    second: White Tailored Blouse with Rolled Sleeves_12
+  - first:
+      213: -2201693458779544807
+    second: White Tailored Blouse with Rolled Sleeves_13
+  - first:
+      213: -7600484931059557523
+    second: White Tailored Blouse with Rolled Sleeves_14
+  - first:
+      213: 7289118883508265658
+    second: White Tailored Blouse with Rolled Sleeves_15
+  - first:
+      213: -2701541413382009835
+    second: White Tailored Blouse with Rolled Sleeves_16
+  - first:
+      213: 3783504572737311977
+    second: White Tailored Blouse with Rolled Sleeves_17
+  - first:
+      213: 7873065861208011158
+    second: White Tailored Blouse with Rolled Sleeves_18
+  - first:
+      213: 4907009347327801354
+    second: White Tailored Blouse with Rolled Sleeves_19
+  - first:
+      213: 5538611133771273416
+    second: White Tailored Blouse with Rolled Sleeves_20
+  - first:
+      213: 1715761542731911318
+    second: White Tailored Blouse with Rolled Sleeves_21
+  - first:
+      213: -5242124100037793541
+    second: White Tailored Blouse with Rolled Sleeves_22
+  - first:
+      213: -7277134325364505342
+    second: White Tailored Blouse with Rolled Sleeves_23
+  - first:
+      213: 259348429671197548
+    second: White Tailored Blouse with Rolled Sleeves_24
+  - first:
+      213: 6945605652796190110
+    second: White Tailored Blouse with Rolled Sleeves_25
+  - first:
+      213: 366248539811852797
+    second: White Tailored Blouse with Rolled Sleeves_26
+  - first:
+      213: -9137728886643938577
+    second: White Tailored Blouse with Rolled Sleeves_27
+  - first:
+      213: -4288219363434833217
+    second: White Tailored Blouse with Rolled Sleeves_28
+  - first:
+      213: 892681863108940630
+    second: White Tailored Blouse with Rolled Sleeves_29
+  - first:
+      213: -94605361418018527
+    second: White Tailored Blouse with Rolled Sleeves_30
+  - first:
+      213: -3052101038557591643
+    second: White Tailored Blouse with Rolled Sleeves_31
+  - first:
+      213: 2386888960626237461
+    second: White Tailored Blouse with Rolled Sleeves_32
+  - first:
+      213: -9189810771483443718
+    second: White Tailored Blouse with Rolled Sleeves_33
+  - first:
+      213: -8529791543144339897
+    second: White Tailored Blouse with Rolled Sleeves_34
+  - first:
+      213: -4990160245235869885
+    second: White Tailored Blouse with Rolled Sleeves_35
+  - first:
+      213: -783593686355801787
+    second: White Tailored Blouse with Rolled Sleeves_36
+  - first:
+      213: 1702727928936950662
+    second: White Tailored Blouse with Rolled Sleeves_37
+  - first:
+      213: 7963312221002044330
+    second: White Tailored Blouse with Rolled Sleeves_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1312
+        height: 1199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c4214bcb19c30f0800000000000000
+      internalID: -1135872766343230331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1054
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de4df0e09df96280800000000000000
+      internalID: -9049423177532485935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 993
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552ba86f3bcdd2a40800000000000000
+      internalID: 5345170998252188245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1010
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9e927bd485b0dc0800000000000000
+      internalID: -3671743980381804090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1007
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843b4a2c97af259b0800000000000000
+      internalID: -5092732827739049144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 987
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b566abd46537b9960800000000000000
+      internalID: 7609802809881028187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 957
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ce7d1848fd0f400800000000000000
+      internalID: 356030130769357936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 938
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3249d78a1a67c5310800000000000000
+      internalID: 1395120421266625571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 961
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fae8d394a30e830800000000000000
+      internalID: 4098339747146936216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 909
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f5ecb4adc6e0820800000000000000
+      internalID: 2886364096021553031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 873
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95264573700187b50800000000000000
+      internalID: 6591035677835813465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 811
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f062d75f7f07190800000000000000
+      internalID: -7966595107079712892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 797
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105b9c71a889906d0800000000000000
+      internalID: -3023717955930573567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 734
+        width: 6
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913e42dd6730271e0800000000000000
+      internalID: -2201693458779544807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 779
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b5c7b6937a58690800000000000000
+      internalID: -7600484931059557523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 785
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab22a115107282560800000000000000
+      internalID: 7289118883508265658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 785
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ccb5dd562328ad0800000000000000
+      internalID: -2701541413382009835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 750
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4d210fc55b18430800000000000000
+      internalID: 3783504572737311977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 763
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691fe8effafb24d60800000000000000
+      internalID: 7873065861208011158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 769
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08bef0c003391440800000000000000
+      internalID: 4907009347327801354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 750
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4d5793b791ddc40800000000000000
+      internalID: 5538611133771273416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 704
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690dfc9580c9fc710800000000000000
+      internalID: 1715761542731911318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 549
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8abbca7eb3047b0800000000000000
+      internalID: -5242124100037793541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 505
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205c8d113ec620b90800000000000000
+      internalID: -7277134325364505342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 499
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b6b9fc504699300800000000000000
+      internalID: 259348429671197548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dacd4ba8fb36060800000000000000
+      internalID: 6945605652796190110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 444
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1bdf24b1d251500800000000000000
+      internalID: 366248539811852797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 347
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea23c9cdf3403180800000000000000
+      internalID: -9137728886643938577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 339
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbad38b753f2d74c0800000000000000
+      internalID: -4288219363434833217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 310
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653da04cc61736c00800000000000000
+      internalID: 892681863108940630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 265
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121e4decce4efaef0800000000000000
+      internalID: -94605361418018527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 264
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a78c22b642c4a5d0800000000000000
+      internalID: -3052101038557591643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 263
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510ad680ddeef1120800000000000000
+      internalID: 2386888960626237461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 258
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdbba40bcb377080800000000000000
+      internalID: -9189810771483443718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 231
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74620c6c8c710a980800000000000000
+      internalID: -8529791543144339897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 233
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347907a22b36fbab0800000000000000
+      internalID: -4990160245235869885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 218
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5490684a1bd1025f0800000000000000
+      internalID: -783593686355801787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 220
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6c69a70e41a710800000000000000
+      internalID: 1702727928936950662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White Tailored Blouse with Rolled Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 210
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa39a58064e538e60800000000000000
+      internalID: 7963312221002044330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      White Tailored Blouse with Rolled Sleeves_0: -1135872766343230331
+      White Tailored Blouse with Rolled Sleeves_1: -9049423177532485935
+      White Tailored Blouse with Rolled Sleeves_10: 6591035677835813465
+      White Tailored Blouse with Rolled Sleeves_11: -7966595107079712892
+      White Tailored Blouse with Rolled Sleeves_12: -3023717955930573567
+      White Tailored Blouse with Rolled Sleeves_13: -2201693458779544807
+      White Tailored Blouse with Rolled Sleeves_14: -7600484931059557523
+      White Tailored Blouse with Rolled Sleeves_15: 7289118883508265658
+      White Tailored Blouse with Rolled Sleeves_16: -2701541413382009835
+      White Tailored Blouse with Rolled Sleeves_17: 3783504572737311977
+      White Tailored Blouse with Rolled Sleeves_18: 7873065861208011158
+      White Tailored Blouse with Rolled Sleeves_19: 4907009347327801354
+      White Tailored Blouse with Rolled Sleeves_2: 5345170998252188245
+      White Tailored Blouse with Rolled Sleeves_20: 5538611133771273416
+      White Tailored Blouse with Rolled Sleeves_21: 1715761542731911318
+      White Tailored Blouse with Rolled Sleeves_22: -5242124100037793541
+      White Tailored Blouse with Rolled Sleeves_23: -7277134325364505342
+      White Tailored Blouse with Rolled Sleeves_24: 259348429671197548
+      White Tailored Blouse with Rolled Sleeves_25: 6945605652796190110
+      White Tailored Blouse with Rolled Sleeves_26: 366248539811852797
+      White Tailored Blouse with Rolled Sleeves_27: -9137728886643938577
+      White Tailored Blouse with Rolled Sleeves_28: -4288219363434833217
+      White Tailored Blouse with Rolled Sleeves_29: 892681863108940630
+      White Tailored Blouse with Rolled Sleeves_3: -3671743980381804090
+      White Tailored Blouse with Rolled Sleeves_30: -94605361418018527
+      White Tailored Blouse with Rolled Sleeves_31: -3052101038557591643
+      White Tailored Blouse with Rolled Sleeves_32: 2386888960626237461
+      White Tailored Blouse with Rolled Sleeves_33: -9189810771483443718
+      White Tailored Blouse with Rolled Sleeves_34: -8529791543144339897
+      White Tailored Blouse with Rolled Sleeves_35: -4990160245235869885
+      White Tailored Blouse with Rolled Sleeves_36: -783593686355801787
+      White Tailored Blouse with Rolled Sleeves_37: 1702727928936950662
+      White Tailored Blouse with Rolled Sleeves_38: 7963312221002044330
+      White Tailored Blouse with Rolled Sleeves_4: -5092732827739049144
+      White Tailored Blouse with Rolled Sleeves_5: 7609802809881028187
+      White Tailored Blouse with Rolled Sleeves_6: 356030130769357936
+      White Tailored Blouse with Rolled Sleeves_7: 1395120421266625571
+      White Tailored Blouse with Rolled Sleeves_8: 4098339747146936216
+      White Tailored Blouse with Rolled Sleeves_9: 2886364096021553031
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

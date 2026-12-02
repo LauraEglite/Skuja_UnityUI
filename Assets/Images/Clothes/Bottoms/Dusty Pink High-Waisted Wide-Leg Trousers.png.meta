@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 3ec27fa1a51ac8f44959ad3af69bf1d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4833599152667183708
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_0
+  - first:
+      213: 7540301483085265934
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_1
+  - first:
+      213: -4180909225185400920
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_2
+  - first:
+      213: -8571426362609227287
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_3
+  - first:
+      213: -2758136204754672170
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_4
+  - first:
+      213: 6603148370048666784
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_5
+  - first:
+      213: 8354478174624669663
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_6
+  - first:
+      213: 3901317574791476402
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_7
+  - first:
+      213: -2762328765528260137
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_8
+  - first:
+      213: -3444860443847317370
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_9
+  - first:
+      213: 8148457140655633686
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_10
+  - first:
+      213: -6331411478423036533
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_11
+  - first:
+      213: -3877756485145266592
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_12
+  - first:
+      213: 6757376924777564495
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_13
+  - first:
+      213: 7357699225028707072
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_14
+  - first:
+      213: 8136351702271083493
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_15
+  - first:
+      213: 4509911716827155094
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_16
+  - first:
+      213: -729496962077326414
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_17
+  - first:
+      213: 4594962092285059225
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_18
+  - first:
+      213: 2063092353726019654
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_19
+  - first:
+      213: -3868872555636959688
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_20
+  - first:
+      213: -7309817679616085576
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_21
+  - first:
+      213: -3676028500946903356
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_22
+  - first:
+      213: 7362771769488281277
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_23
+  - first:
+      213: -1340334014359332173
+    second: Dusty Pink High-Waisted Wide-Leg Trousers_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1015
+        height: 1536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5b4ae1e2b9becb0800000000000000
+      internalID: -4833599152667183708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1031
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cf5a6af3884a860800000000000000
+      internalID: 7540301483085265934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_2
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 803
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7abaa063d6af5c0800000000000000
+      internalID: -4180909225185400920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_3
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 747
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92246f22d2c0980800000000000000
+      internalID: -8571426362609227287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_4
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 694
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d524792cb129b9d0800000000000000
+      internalID: -2758136204754672170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 699
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac43f3257813ab50800000000000000
+      internalID: 6603148370048666784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_6
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 695
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfd14ac2a111f370800000000000000
+      internalID: 8354478174624669663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_7
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 621
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b43f690aa3442630800000000000000
+      internalID: 3901317574791476402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 609
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d148d98f9c3aa9d0800000000000000
+      internalID: -2762328765528260137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_9
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 585
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688afaf8da56130d0800000000000000
+      internalID: -3444860443847317370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 563
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6153648d892251170800000000000000
+      internalID: 8148457140655633686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 575
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d93cd3ece4228a0800000000000000
+      internalID: -6331411478423036533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_12
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 555
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066f271a5017f2ac0800000000000000
+      internalID: -3877756485145266592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_13
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 517
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49c9cec28607cd50800000000000000
+      internalID: 6757376924777564495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 479
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003c000667ccb1660800000000000000
+      internalID: 7357699225028707072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_15
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 475
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34385d3c02ae070800000000000000
+      internalID: 8136351702271083493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_16
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 486
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69acad9dfcc669e30800000000000000
+      internalID: 4509911716827155094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_17
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 396
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b387a6c06e40e5f0800000000000000
+      internalID: -729496962077326414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_18
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 357
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99069038da594cf30800000000000000
+      internalID: 4594962092285059225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_19
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 301
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648f9a2a09391ac10800000000000000
+      internalID: 2063092353726019654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_20
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 307
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8365008a8e00f4ac0800000000000000
+      internalID: -3868872555636959688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_21
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 309
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1fc99ac8f4e8a90800000000000000
+      internalID: -7309817679616085576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_22
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 246
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce19d80e8f1cfcc0800000000000000
+      internalID: -3676028500946903356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 113
+        width: 6
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe8f9a2ae1dd2660800000000000000
+      internalID: 7362771769488281277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dusty Pink High-Waisted Wide-Leg Trousers_24
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 212
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba1db9b05d266de0800000000000000
+      internalID: -1340334014359332173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dusty Pink High-Waisted Wide-Leg Trousers_0: -4833599152667183708
+      Dusty Pink High-Waisted Wide-Leg Trousers_1: 7540301483085265934
+      Dusty Pink High-Waisted Wide-Leg Trousers_10: 8148457140655633686
+      Dusty Pink High-Waisted Wide-Leg Trousers_11: -6331411478423036533
+      Dusty Pink High-Waisted Wide-Leg Trousers_12: -3877756485145266592
+      Dusty Pink High-Waisted Wide-Leg Trousers_13: 6757376924777564495
+      Dusty Pink High-Waisted Wide-Leg Trousers_14: 7357699225028707072
+      Dusty Pink High-Waisted Wide-Leg Trousers_15: 8136351702271083493
+      Dusty Pink High-Waisted Wide-Leg Trousers_16: 4509911716827155094
+      Dusty Pink High-Waisted Wide-Leg Trousers_17: -729496962077326414
+      Dusty Pink High-Waisted Wide-Leg Trousers_18: 4594962092285059225
+      Dusty Pink High-Waisted Wide-Leg Trousers_19: 2063092353726019654
+      Dusty Pink High-Waisted Wide-Leg Trousers_2: -4180909225185400920
+      Dusty Pink High-Waisted Wide-Leg Trousers_20: -3868872555636959688
+      Dusty Pink High-Waisted Wide-Leg Trousers_21: -7309817679616085576
+      Dusty Pink High-Waisted Wide-Leg Trousers_22: -3676028500946903356
+      Dusty Pink High-Waisted Wide-Leg Trousers_23: 7362771769488281277
+      Dusty Pink High-Waisted Wide-Leg Trousers_24: -1340334014359332173
+      Dusty Pink High-Waisted Wide-Leg Trousers_3: -8571426362609227287
+      Dusty Pink High-Waisted Wide-Leg Trousers_4: -2758136204754672170
+      Dusty Pink High-Waisted Wide-Leg Trousers_5: 6603148370048666784
+      Dusty Pink High-Waisted Wide-Leg Trousers_6: 8354478174624669663
+      Dusty Pink High-Waisted Wide-Leg Trousers_7: 3901317574791476402
+      Dusty Pink High-Waisted Wide-Leg Trousers_8: -2762328765528260137
+      Dusty Pink High-Waisted Wide-Leg Trousers_9: -3444860443847317370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
