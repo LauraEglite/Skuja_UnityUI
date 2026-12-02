@@ -12,13 +12,13 @@ izvēlēties apģērbu un aksesuārus.
 - [x] Izveidot Unity 2D projektu.
 - [x] Izveidot GitHub repozitoriju.
 - [x] Savienot projektu ar GitHub.
-- [ ] Izveidot sākuma ainu (MainMenu).
-- [ ] Pievienot fona attēlu (Image).
-- [ ] Pievienot spēles nosaukumu (Text).
-- [ ] Izveidot pogu "Sākt spēli" (Button).
-- [ ] Izveidot pogu "Iziet" (Button).
-- [ ] Izveidot tēla veidošanas ainu.
-- [ ] Nodrošināt pārslēgšanos starp ainām.
+- [x] Izveidot sākuma ainu (MainMenu).
+- [x] Pievienot fona attēlu (Image).
+- [x] Pievienot spēles nosaukumu (Text).
+- [x] Izveidot pogu "Sākt spēli" (Button).
+- [x] Izveidot pogu "Iziet" (Button).
+- [x] Izveidot tēla veidošanas ainu.
+- [x] Nodrošināt pārslēgšanos starp ainām.
 - [ ] Pievienot divus apģērbjamus tēlus (Image).
 - [ ] Pievienot tēla vārda ievades lauku (Input Field).
 - [ ] Pievienot dzimšanas gada ievades lauku (Input Field).
